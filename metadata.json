@@ -1,0 +1,6 @@
+{
+  "name": "Digital Transaction Fraud Pattern Analyzer",
+  "description": "Full-stack digital payment fraud detection, explainability, network graph, and investigation workbench powered by modular rule detectors, NetworkX, and scikit-learn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
